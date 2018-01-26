@@ -1,1 +1,1 @@
-how to build a custom tempalte
+how to build a custom template

@@ -22,13 +22,17 @@ exists or not), then the command will look like this:
 
 * bash script
   ```text
-     sh ExecuteCustomInit.sh --project-type custom --project-target "foo/custom_template_demo_1" --custom-template "https://github.com/maxbalan/custom-template-demo"
-      --custom-template-target "gradle-init/custom-template-demo/java/demo_1"
+     sh ExecuteCustomInit.sh --project-type custom \
+                             --project-target "foo/custom_template_demo_1" \
+                             --custom-template "https://github.com/maxbalan/custom-template-demo.git" \
+                             --custom-template-target "gradle-init/custom-template-demo/java/demo_1"
   ```
   
 * hitting plugin directly 
 
    ```text
-      gradle --project-type custom --project-target "foo/custom_template_demo_1" --custom-template "https://github.com/maxbalan/custom-template-demo"
-       --custom-template-target "gradle-init/custom-template-demo/java/demo_1"
+      gradle --project-type custom \
+             --project-target "foo/custom_template_demo_1" \
+             --custom-template "https://github.com/maxbalan/custom-template-demo.git" \
+             --custom-template-target "gradle-init/custom-template-demo/java/demo_1"
    ```

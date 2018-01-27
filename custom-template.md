@@ -98,7 +98,7 @@ the plugin have all the rights to access that repo in case it is private one. Th
 in more details on [custom-template-demo](https://github.com/maxbalan/gradle-custom-init/wiki/custom-template-demo) page, here is how to set it
 
 ```bash
-    gradle custom-init --project-type custom --custom-template git@github.com:maxbalan/custom-template-demo.git
+    gradle custom-init --project-type custom --custom-template https://github.com/maxbalan/custom-template-demo.git
 ```
 
 Though it is not advantageous to create a repository for each template you might want to build, its most probably you are gonna nest them all
@@ -119,7 +119,9 @@ Lets assume you have a nested template repository as follow
 having the above structure in your repository lets assume you want to deploy java project, then the command is as follow
 
 ```bash
-    gradle custom-init --project-type custom --custom-template git@github.com:maxbalan/custom-template-demo.git --custom-template-target "foo/init/java"
+    gradle custom-init --project-type custom \
+                       --custom-template https://github.com/maxbalan/custom-template-demo.git \
+                       --custom-template-target "foo/init/java"
 ```
 
 as a result of the command above a java project will be created in the directory where the command was ran.

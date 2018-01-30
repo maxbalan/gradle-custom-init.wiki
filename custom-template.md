@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 This template will build a a custom template project. As this is not a predefined template by this plugin, you will have to make sure your
 template is set in predefined way as described in section bellow [How-To-Build-My-Own-Template](#how-to-build-my-own-template).
 
@@ -15,6 +15,8 @@ As this is not a predefined plugin template make sure you arrange the template s
     * **script** - here you should add a file called **CustomInit.properties**, in this files you can specify any argument that should be replaced
       in the files under `template` directory, replacement will takes place as described in [template-engine](http://docs.groovy-lang.org/latest/html/documentation/template-engines.html#_introduction)
       so make sure all defined markdowns comply with groovy-template-engine otherwise it won't be replaced during the build operation
+
+**NOTE:** though the groovy template engine is cool, it is unstable when it encounters similar syntax to the one it is expecting e.g.(bash script). For now it is suggested to have your templates simple. A fix might be provided later.
       
 As a summary of the things mentioned above lets have an example in order to better understand how the things works:
 * Lets assume we have the following structure for the project

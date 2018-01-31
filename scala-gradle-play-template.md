@@ -1,0 +1,1 @@
+gradle scala play tempalte
